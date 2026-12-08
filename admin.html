@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+    <a class="brand-mini" href="admin.html">
+        <span class="brand-mark small">KQ</span>
+        <span>King & Queen <small>ADMIN CONSOLE</small></span>
+    </a>
+
+    <button id="logoutBtn" class="btn ghost">Log out</button>
+</header>
+
+<main class="page-wrap">
+
+    <div class="page-heading">
+        <div>
+            <p class="eyebrow blue">OVERVIEW</p>
+            <h1>Selection Dashboard</h1>
+            <p class="muted">Manage users and view selection results.</p>
+        </div>
+
+        <button id="refreshBtn" class="btn secondary">
+            Refresh Data
+        </button>
+    </div>
+
+    <section class="stats-grid">
+        <article class="stat-card">
+            <span>Total Selections</span>
+            <strong id="totalSelections">0</strong>
+        </article>
+
+        <article class="stat-card">
+            <span>King Candidates</span>
+            <strong id="kingCandidates">0</strong>
+        </article>
+
+        <article class="stat-card">
+            <span>Queen Candidates</span>
+            <strong id="queenCandidates">0</strong>
+        </article>
+
+        <article class="stat-card">
+            <span>Selection Users</span>
+            <strong id="userCount">0</strong>
+        </article>
+    </section>
+
+    <div class="admin-grid">
+
+        <section class="panel">
+            <h2>Create Selection Account</h2>
+
+            <form id="accountForm" class="stack">
+                <label>
+                    Username
+                    <input id="newUsername" required minlength="3">
+                </label>
+
+                <label>
+                    Temporary Password
+                    <input id="newPassword" type="password"
+                           required minlength="8">
+                </label>
+
+                <button class="btn primary" type="submit">
+                    Create Account
+                </button>
+
+                <p id="accountMessage" class="message"></p>
+            </form>
+        </section>
+
+        <section class="panel">
+            <h2>King Ranking</h2>
+            <div id="kingRanking" class="ranking-list"></div>
+        </section>
+
+        <section class="panel">
+            <h2>Queen Ranking</h2>
+            <div id="queenRanking" class="ranking-list"></div>
+        </section>
+
+        <section class="panel wide">
+            <div class="section-title">
+                <h2>All Selection Results</h2>
+                <button id="exportBtn" class="btn secondary">
+                    Export Excel
+                </button>
+            </div>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Type</th>
+                            <th>Room</th>
+                            <th>Candidate</th>
+                            <th>Selections</th>
+                        </tr>
+                    </thead>
+                    <tbody id="resultsBody"></tbody>
+                </table>
+            </div>
+
+            <p id="dashboardMessage" class="message"></p>
+        </section>
+
+    </div>
+</main>
+
+<script type="module" src="js/admin.js"></script>
+</body>
+</html>
