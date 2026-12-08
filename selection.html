@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Selections</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a class="brand-mini" href="selection.html">
+        <span class="brand-mark small">KQ</span>
+        <span>King & Queen <small>SELECTION PORTAL</small></span>
+    </a>
+
+    <div class="top-actions">
+        <span id="welcomeUser" class="user-chip"></span>
+        <button id="logoutBtn" class="btn ghost">Log out</button>
+    </div>
+</header>
+
+<main class="page-wrap">
+    <div class="page-heading">
+        <div>
+            <p class="eyebrow blue">SELECTION WORKSPACE</p>
+            <h1>Record a selection</h1>
+            <p class="muted">Add the candidates you select.</p>
+        </div>
+    </div>
+
+    <div class="content-grid">
+
+        <section class="panel">
+            <h2>New selection</h2>
+
+            <form id="selectionForm" class="stack">
+
+                <div class="field-grid">
+                    <label>
+                        Selection Type
+                        <select id="kind">
+                            <option>King</option>
+                            <option>Queen</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Room
+                        <select id="room">
+                            <option>A</option>
+                            <option>B</option>
+                            <option>C</option>
+                            <option>D</option>
+                        </select>
+                    </label>
+                </div>
+
+                <label>
+                    Candidate Name
+                    <input id="candidateName" required
+                           placeholder="Enter candidate name">
+                </label>
+
+                <button class="btn primary full" type="submit">
+                    Save Selection
+                </button>
+
+                <p id="selectionMessage" class="message"></p>
+            </form>
+        </section>
+
+        <section class="panel">
+            <div class="section-title">
+                <h2>My Selection History</h2>
+                <span id="myCount" class="count-bubble">0</span>
+            </div>
+
+            <div id="mySelections" class="record-list"></div>
+        </section>
+
+    </div>
+</main>
+
+<script type="module" src="js/selection.js"></script>
+</body>
+</html>
