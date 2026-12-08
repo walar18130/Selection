@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>King & Queen Selection</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-page">
+
+<main class="login-shell">
+    <section class="brand-panel">
+        <div class="brand-mark">KQ</div>
+        <p class="eyebrow">EVENT MANAGEMENT</p>
+        <h1>King & Queen<br>Selection</h1>
+        <p class="muted-light">
+            A simple and organized selection management system.
+        </p>
+        <div class="brand-foot">KING & QUEEN SELECTION PORTAL</div>
+    </section>
+
+    <section class="login-panel">
+        <p class="eyebrow blue">WELCOME BACK</p>
+        <h2>Sign in to continue</h2>
+        <p class="muted">Enter your account details.</p>
+
+        <form id="loginForm" class="stack">
+            <label>
+                Username
+                <input id="username" required placeholder="Enter username">
+            </label>
+
+            <label>
+                Password
+                <input id="password" type="password" required
+                       placeholder="Enter password">
+            </label>
+
+            <button class="btn primary full" type="submit">
+                Sign in
+            </button>
+
+            <p id="loginError" class="message error"></p>
+        </form>
+    </section>
+</main>
+
+<script type="module" src="js/login.js"></script>
+</body>
+</html>
